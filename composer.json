@@ -40,7 +40,7 @@
         "maglnet/composer-require-checker": "^4.1",
         "php-forge/baseline": "^0.2",
         "php-forge/coding-standard": "^0.3",
-        "php-forge/debug-core": "^0.1@dev",
+        "php-forge/debug-core": "^0.2@dev",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.0.3",
