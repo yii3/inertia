@@ -45,7 +45,7 @@
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.0.3",
         "phpunit/phpunit": "^12.5",
-        "yii2-extensions/scaffold": "^0.2"
+        "yii2-extensions/scaffold": "^0.7"
     },
     "autoload": {
         "psr-4": {
